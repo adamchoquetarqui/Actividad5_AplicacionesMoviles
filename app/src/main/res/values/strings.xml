@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">App Clima</string>
+    <string name="search_city">Buscar ciudad</string>
+    <string name="search_hint">Ingresa el nombre de una ciudad</string>
+    <string name="search_button">Buscar</string>
+    <string name="city_not_found">Ciudad no encontrada</string>
+    <string name="error_occurred">Ocurrió un error</string>
+    <string name="no_internet">Sin conexión a internet</string>
+    <string name="try_again">Intentar de nuevo</string>
+    <string name="temperature">Temperatura</string>
+    <string name="feels_like">Se siente como</string>
+    <string name="humidity">Humedad</string>
+    <string name="wind_speed">Velocidad del viento</string>
+    <string name="pressure">Presión</string>
+    <string name="visibility">Visibilidad</string>
+    <string name="uv_index">Índice UV</string>
+    <string name="condition">Condición</string>
+    <string name="last_updated">Última actualización</string>
+    <string name="loading">Cargando...</string>
+    <string name="enter_city_name">Ingresa el nombre de una ciudad para ver el clima</string>
+</resources>
